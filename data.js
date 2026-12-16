@@ -10,7 +10,7 @@ window.SEASON = {
     { name: "Мария Зачиняева",       trophies: 3, photo: "img/people/mariya-zachinyaeva.webp" },
     { name: "Марина Левая",          trophies: 2, photo: "img/people/marina-levaya.webp" },
     { name: "Антонина Логутенкова",  trophies: 1, photo: "img/people/antonina-logutenkova.webp" },
-    { name: "Евгений Ротов",         trophies: 1, photo: "img/people/evgeniy-rotov.webp" },
+    { name: "Евгений Ротов",         trophies: 2, photo: "img/people/evgeniy-rotov.webp" },
     { name: "Сакина Абдулкасимова",  trophies: 1, photo: "img/people/sakina-abdulkasimova.webp" },
     { name: "Алла Ульянова",         trophies: 1, photo: "img/people/alla-ulyanova.webp" }
   ]

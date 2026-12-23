@@ -4,7 +4,7 @@
 // 02.11.2026 – список от Андрея Чернова (имя, фото, кейсы), 12 кейсов на 7 учеников.
 // 02.11.2026 – Андрей Ковалев отчитался о 4-й оплате (3 → 4).
 window.SEASON = {
-  updated: "21 декабря 2026",
+  updated: "23 декабря 2026",
   people: [
     { name: "Андрей Ковалев",        trophies: 4, photo: "img/people/andrey-kovalev.webp" },
     { name: "Мария Зачиняева",       trophies: 3, photo: "img/people/mariya-zachinyaeva.webp" },
@@ -13,6 +13,7 @@ window.SEASON = {
     { name: "Евгений Ротов",         trophies: 2, photo: "img/people/evgeniy-rotov.webp" },
     { name: "Сакина Абдулкасимова",  trophies: 1, photo: "img/people/sakina-abdulkasimova.webp" },
     { name: "Алла Ульянова",         trophies: 1, photo: "img/people/alla-ulyanova.webp" },
-    { name: "Сергей Стариков",        trophies: 1, photo: "img/people/Официальный портрет мужчины в костюме.png" }
+    { name: "Сергей Стариков",        trophies: 1, photo: "img/people/Официальный портрет мужчины в костюме.png" },
+    { name: "Юлия Скутина",          trophies: 1, photo: "img/people/yulia-skutina.jpg" }
   ]
 };
